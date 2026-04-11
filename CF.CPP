@@ -1,12 +1,18 @@
-//domino piling
-#include <bits/stdc++.h>
+#include<bits/stdc++.h>
 using namespace std;
-int main() {
-int m,n;
-cin>>m>>n;  
-int totalsquare=m*n;
-int maxdomino=totalsquare/2;
-cout<<"max no of domino is "<<maxdomino;    
-
-    return 0;
+int main(){
+    int n,k;
+    cin>>n;
+    cin>>k;
+    int arr[n];
+    for(int i=0;i<n;i++){
+        cin>>arr[i];
+    }
+    int ans=0;
+    for(int i=0;i<n;i++){
+        if(arr[k]>0 && arr[i]>=arr[k]){
+            ans+=1;
+        }
+    }
+    cout<<ans;
 }
